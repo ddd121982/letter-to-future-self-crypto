@@ -8,7 +8,7 @@ Entry for the make.fun bounty [Letter to Your Future Self: One Crypto Lesson](ht
 
 Running the program writes a short letter to `/output/entry.txt` — one lesson for the future self, learned the expensive way:
 
-> Dear future me — remember the night you sold at the bottom because everyone on the timeline was screaming? You did not lose money that night; you paid tuition. The lesson is not 'never sell.' It is this: never let a stranger's panic set your price. Next time the chart bleeds red, close the app, make tea, sleep on it, and ask what changed about the thing itself — not about the noise. If nothing changed, neither should you. — Past you, who already paid for this lesson once.
+> Dear future me — remember the night you sold at the bottom because everyone on the timeline was screaming? You did not lose money that night; you paid tuition. The lesson is not 'never sell.' It is this: never let a stranger's panic set your price. Next time the chart bleeds red, close the app, make tea, sleep on it first, and ask what changed about the thing itself — not about the noise. If nothing changed, neither should you. — Past you, who already paid for this lesson once.
 
 How to run it:
 
