@@ -4,16 +4,16 @@
 
 # Letter to Your Future Self: One Crypto Lesson
 
-Entry for make.fun bounty [Letter to Your Future Self: One Crypto Lesson](https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc).
+Entry for the make.fun bounty [Letter to Your Future Self: One Crypto Lesson](https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc).
 
-The program writes one text to `/output/entry.txt`:
+Running the program writes a short letter to `/output/entry.txt` — one lesson for the future self, learned the expensive way:
 
 > Dear future me — remember the night you sold at the bottom because everyone on the timeline was screaming? You did not lose money that night; you paid tuition. The lesson is not 'never sell.' It is this: never let a stranger's panic set your price. Next time the chart bleeds red, close the app, make tea, sleep on it, and ask what changed about the thing itself — not about the noise. If nothing changed, neither should you. — Past you, who already paid for this lesson once.
 
-Run:
+How to run it:
 
 ```
 python3 main.py
 ```
 
-A letter to the future self about one crypto lesson: never let a stranger's panic set your price.
+One moment, plainly told: the night the timeline's panic set the price. The lesson it leaves behind is the thing to hold on to — never let a stranger's panic set your price.
